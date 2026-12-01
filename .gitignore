@@ -1,0 +1,8 @@
+.dart_tool/
+build/
+.flutter-plugins*
+.packages
+*.g.dart
+lib/l10n/app_localizations*.dart
+android/
+ios/

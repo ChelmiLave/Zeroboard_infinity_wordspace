@@ -1,0 +1,598 @@
+{
+  "@@locale": "es",
+  "appTitle": "ZeroBoard",
+  "navProjects": "Proyectos",
+  "navNotes": "Notas",
+  "navSettings": "Ajustes",
+  "projectsTitle": "Mis proyectos",
+  "filterAll": "Todos",
+  "typeCanvas": "Canvas",
+  "typeSlides": "Slides",
+  "typeDocument": "Docs",
+  "newProject": "Nuevo proyecto",
+  "projectTitleLabel": "Título",
+  "projectDescriptionLabel": "Descripción (opcional)",
+  "projectTypeLabel": "Tipo",
+  "create": "Crear",
+  "cancel": "Cancelar",
+  "rename": "Renombrar",
+  "renameProject": "Renombrar proyecto",
+  "delete": "Eliminar",
+  "deleteProjectTitle": "¿Eliminar proyecto?",
+  "deleteProjectBody": "«{title}» se quitará de este dispositivo.",
+  "@deleteProjectBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "errTitleEmpty": "Escribe un título.",
+  "errTitleTooLong": "El título puede tener como máximo 120 caracteres.",
+  "errNotFound": "Ese proyecto ya no existe.",
+  "errGeneric": "Algo salió mal. Tu trabajo sigue guardado en este dispositivo.",
+  "emptyProjectsTitle": "Aún no hay proyectos",
+  "emptyProjectsBody": "Crea tu primer proyecto. Funciona sin internet.",
+  "emptyFilterTitle": "Nada coincide con este filtro",
+  "emptyFilterBody": "Todavía no hay proyectos de este tipo.",
+  "clearFilter": "Ver todos",
+  "retry": "Reintentar",
+  "loadError": "No se pudieron cargar tus proyectos.",
+  "syncLocal": "Solo local",
+  "syncPending": "Pendiente de sincronizar",
+  "syncSyncing": "Sincronizando",
+  "syncSynced": "Sincronizado",
+  "syncConflict": "Conflicto",
+  "syncError": "Error de sincronización",
+  "savedLocally": "Guardado en este dispositivo",
+  "modifiedOn": "Modificado {date}",
+  "@modifiedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "projectActions": "Acciones del proyecto",
+  "notesTitle": "Notas",
+  "editorComingSoonTitle": "Editor próximamente",
+  "editorComingSoonBody": "El editor de {type} llega en una fase posterior. Tu proyecto ya está guardado en este dispositivo.",
+  "@editorComingSoonBody": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Ajustes",
+  "appearance": "Apariencia",
+  "themeSystem": "Automático",
+  "themeLight": "Claro",
+  "themeDark": "Oscuro",
+  "language": "Idioma",
+  "languageSystem": "Sistema",
+  "languageSpanish": "Español",
+  "languageEnglish": "English",
+  "cloudSync": "Sincronización en la nube",
+  "cloudSyncBody": "Inicia sesión con Google para guardar tus proyectos en una carpeta privada de tu Drive y abrirlos en tus otros dispositivos. No se lee nada más de tu Drive.",
+  "storage": "Almacenamiento",
+  "storageBody": "Todo se guarda en este dispositivo y funciona sin conexión.",
+  "about": "Acerca de",
+  "aboutVersion": "ZeroBoard versión {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "newNote": "Nueva nota",
+  "untitledNote": "Sin título",
+  "noteTitleHint": "Título",
+  "noteBodyHint": "Escribe tu nota…",
+  "searchNotes": "Buscar notas",
+  "emptyNotesTitle": "Aún no hay notas",
+  "emptyNotesBody": "Captura ideas rápidas. Las notas funcionan sin internet.",
+  "emptyNotesSearchTitle": "No se encontraron notas",
+  "emptyNotesSearchBody": "Prueba otra palabra, etiqueta o categoría.",
+  "noteColor": "Color",
+  "noteCategory": "Categoría",
+  "noCategory": "Sin categoría",
+  "newCategory": "Nueva categoría",
+  "categoryNameLabel": "Nombre de la categoría",
+  "errCategoryEmpty": "Escribe un nombre de categoría.",
+  "errCategoryTooLong": "El nombre puede tener como máximo 40 caracteres.",
+  "noteTags": "Etiquetas",
+  "noteTagsHint": "Sepáralas con comas",
+  "deleteNoteTitle": "¿Eliminar nota?",
+  "deleteNoteBody": "«{title}» se quitará de este dispositivo.",
+  "deleteNoteReferencedBody": "«{title}» se usa en {count, plural, =1{1 canvas} other{{count} canvases}}. Si la eliminas, esos canvases la mostrarán como no disponible.",
+  "colorNone": "Sin color",
+  "colorYellow": "Amarillo",
+  "colorMint": "Menta",
+  "colorBlue": "Azul",
+  "colorPink": "Rosa",
+  "colorViolet": "Violeta",
+  "noteSaving": "Guardando…",
+  "noteSaved": "Guardado en este dispositivo",
+  "noteSaveError": "Aún no se pudo guardar. Tu texto sigue aquí; toca para reintentar.",
+  "editNote": "Nota",
+  "@deleteNoteBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "@deleteNoteReferencedBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toolSelect": "Seleccionar",
+  "toolText": "Texto",
+  "toolRectangle": "Rectángulo",
+  "toolEllipse": "Elipse",
+  "toolLine": "Línea",
+  "undo": "Deshacer",
+  "redo": "Rehacer",
+  "resetView": "Restablecer vista",
+  "styleTitle": "Estilo",
+  "fillColor": "Relleno",
+  "strokeColor": "Borde",
+  "textColor": "Color del texto",
+  "strokeWidth": "Grosor",
+  "fontSize": "Tamaño del texto",
+  "editText": "Editar texto",
+  "duplicate": "Duplicar",
+  "bringToFront": "Traer al frente",
+  "sendToBack": "Enviar al fondo",
+  "deleteElement": "Eliminar elemento",
+  "noFill": "Sin relleno",
+  "canvasLimitReached": "Este canvas llegó a su límite de 2000 elementos.",
+  "canvasSaveError": "Aún no se pudo guardar. Tus cambios siguen aquí; toca para reintentar.",
+  "errContentCorrupt": "No se pudo leer el contenido de este proyecto. No se modificó.",
+  "errContentNewer": "Este proyecto fue guardado por una versión más nueva de ZeroBoard. Actualiza la app para abrirlo.",
+  "canvasEmptyHint": "Elige una herramienta y toca o arrastra en el lienzo.",
+  "selectToStyle": "Selecciona un elemento para cambiar su estilo.",
+  "colorBlack": "Negro",
+  "colorGray": "Gris",
+  "colorRed": "Rojo",
+  "colorOrange": "Naranja",
+  "colorGreen": "Verde",
+  "colorTeal": "Turquesa",
+  "colorWhite": "Blanco",
+  "save": "Guardar",
+  "insertTitle": "Insertar",
+  "insertSticky": "Nota adhesiva",
+  "insertImage": "Imagen",
+  "insertNote": "Nota de Notas",
+  "pickNoteTitle": "Elige una nota",
+  "pickNoteEmpty": "Aún no hay notas. Crea una en la pestaña Notas.",
+  "noteUnavailable": "Nota no disponible",
+  "imageUnavailable": "Imagen no disponible",
+  "openNote": "Abrir nota",
+  "noteReferenceHint": "Muestra la nota en vivo. Si editas la nota, este canvas se actualiza.",
+  "errAssetTooLarge": "Esa imagen pesa más de 25 MB.",
+  "errAssetUnsupported": "Solo se admiten imágenes JPG, PNG, WebP y GIF.",
+  "toolPen": "Lápiz",
+  "toolArrow": "Flecha libre",
+  "toolMulti": "Seleccionar varios",
+  "groupAction": "Agrupar",
+  "ungroupAction": "Desagrupar",
+  "bringForward": "Subir un nivel",
+  "sendBackward": "Bajar un nivel",
+  "deleteSelection": "Eliminar selección",
+  "selectedCount": "{count, plural, =1{1 elemento seleccionado} other{{count} elementos seleccionados}}",
+  "arrowHeadToggle": "Punta de flecha",
+  "closePanel": "Cerrar panel",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shapesTitle": "Formas",
+  "toolRounded": "Rectángulo redondeado",
+  "toolDiamond": "Rombo (decisión)",
+  "toolParallelogram": "Paralelogramo (entrada/salida)",
+  "toolTriangle": "Triángulo",
+  "toolHexagon": "Hexágono (preparación)",
+  "toolLineArrow": "Flecha (recta)",
+  "copy": "Copiar",
+  "paste": "Pegar",
+  "quickActions": "Acciones rápidas",
+  "fingerDraws": "Dibujar con el dedo",
+  "exportTitle": "Exportar",
+  "exportFormat": "Formato",
+  "exportScope": "Área",
+  "exportScopeAll": "Ajustar al contenido",
+  "exportScopeVisible": "Área visible",
+  "exportSizeInfo": "Lado más largo: {pixels} px",
+  "@exportSizeInfo": {
+    "placeholders": {
+      "pixels": {
+        "type": "int"
+      }
+    }
+  },
+  "exportReduced": "Resolución reducida para respetar los límites de memoria de este dispositivo.",
+  "exportPdfNote": "El PDF contiene el dibujo como imagen a la resolución elegida.",
+  "exportAction": "Exportar",
+  "exportWorking": "Exportando…",
+  "exportReady": "Archivo listo",
+  "exportReadyBody": "{name} · {width} × {height} px · {size}",
+  "@exportReadyBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "width": {
+        "type": "int"
+      },
+      "height": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "exportSave": "Guardar en…",
+  "exportSaved": "Guardado",
+  "exportShare": "Compartir",
+  "exportClose": "Cerrar",
+  "exportEmpty": "Todavía no hay nada que exportar.",
+  "errExportNoSpace": "No hay espacio suficiente para exportar. Libera almacenamiento e inténtalo de nuevo.",
+  "errExportFailed": "La exportación falló. Prueba con una resolución menor o un área más pequeña.",
+  "exportQuality": "Calidad",
+  "exportQualityLow": "Baja",
+  "exportQualityMedium": "Media",
+  "exportQualityHigh": "Alta",
+  "slidesAddSlide": "Añadir diapositiva",
+  "slidesDuplicate": "Duplicar diapositiva",
+  "slidesDelete": "Eliminar diapositiva",
+  "slidesMoveEarlier": "Mover diapositiva antes",
+  "slidesMoveLater": "Mover diapositiva después",
+  "slidesBackground": "Fondo de la diapositiva",
+  "slidesPresent": "Presentar",
+  "slidesAddText": "Añadir texto",
+  "slidesShapeRectangle": "Rectángulo",
+  "slidesShapeRounded": "Rectángulo redondeado",
+  "slidesShapeEllipse": "Elipse",
+  "slidesEditText": "Editar texto",
+  "slidesTextHint": "Texto del elemento",
+  "slidesFontBigger": "Texto más grande",
+  "slidesFontSmaller": "Texto más pequeño",
+  "slidesFillColor": "Color de relleno",
+  "slidesTextColor": "Color del texto",
+  "slidesDeleteElement": "Eliminar elemento",
+  "slidesBringForward": "Traer al frente",
+  "slidesSendBack": "Enviar al fondo",
+  "slidesPickColor": "Elige un color",
+  "slidesLimitSlides": "Esta presentación alcanzó su límite de 100 diapositivas.",
+  "slidesLimitElements": "Esta diapositiva alcanzó su límite de 200 elementos.",
+  "slidesSlideLabel": "Diapositiva {number}",
+  "slidesCounter": "{current} / {total}",
+  "@slidesSlideLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "@slidesCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "slidesExportNote": "PDF y PPTX incluyen todas las diapositivas. PNG y JPG exportan la actual.",
+  "fmtTextFormat": "Formato de texto",
+  "fmtAlign": "Alineación",
+  "fmtList": "Lista",
+  "fmtClose": "Cerrar opciones",
+  "fmtBold": "Negrita",
+  "fmtItalic": "Cursiva",
+  "fmtUnderline": "Subrayado",
+  "fmtStrike": "Tachado",
+  "fmtAlignStart": "Alinear al inicio",
+  "fmtAlignCenter": "Centrar",
+  "fmtAlignEnd": "Alinear al final",
+  "fmtAlignJustify": "Justificar",
+  "fmtListBullet": "Lista con viñetas",
+  "fmtListNumbered": "Lista numerada",
+  "fmtListNone": "Sin lista",
+  "fmtListDash": "Guiones",
+  "fmtListArrow": "Flechas",
+  "fmtListCheck": "Marcas de verificación",
+  "fmtListLettered": "Letras (a, b, c)",
+  "fmtListRoman": "Números romanos (i, ii, iii)",
+  "slidesAddImage": "Añadir imagen",
+  "slidesTemplates": "Diseños y temas",
+  "slidesTemplatesLayouts": "Nueva diapositiva con diseño",
+  "slidesTemplatesThemes": "Tema de la presentación",
+  "slidesThemeNote": "Cambia el fondo de todas las diapositivas y el color del texto libre. Las formas e imágenes conservan sus colores.",
+  "slideLayoutBlank": "En blanco",
+  "slideLayoutTitle": "Título",
+  "slideLayoutTitleContent": "Título y lista",
+  "slideLayoutTwoColumns": "Dos columnas",
+  "slideLayoutSection": "Sección",
+  "slideLayoutImageCaption": "Imagen y pie",
+  "slideThemeLight": "Claro",
+  "slideThemeDark": "Oscuro",
+  "slideThemeOcean": "Océano",
+  "slideThemeForest": "Bosque",
+  "slideThemeSunset": "Atardecer",
+  "slideTextTitle": "Título",
+  "slideTextSubtitle": "Subtítulo",
+  "slideTextContent": "Punto",
+  "slideTextColumn": "Encabezado",
+  "slideTextSection": "Nueva sección",
+  "slideTextCaption": "Pie de imagen",
+  "slideTextImage": "Área de imagen",
+  "slidesPptxNote": "Archivo de PowerPoint con texto y formas editables. Las fuentes dependen del dispositivo que lo abra (Calibri por defecto).",
+  "slidesZoomIn": "Acercar",
+  "slidesZoomOut": "Alejar",
+  "slidesZoomFit": "Ajustar a la pantalla",
+  "slidesMoreActions": "Más acciones de la diapositiva",
+  "slidesAddTextShort": "Texto",
+  "slidesShapeRectangleShort": "Cuadro",
+  "slidesShapeRoundedShort": "Redondo",
+  "slidesShapeEllipseShort": "Elipse",
+  "slidesAddImageShort": "Imagen",
+  "slidesEditTextShort": "Editar",
+  "slidesTextColorShort": "Color",
+  "slidesFillColorShort": "Relleno",
+  "slidesBringForwardShort": "Al frente",
+  "slidesSendBackShort": "Al fondo",
+  "slidesDeleteElementShort": "Borrar",
+  "docsHint": "Empieza a escribir…",
+  "docsFormatBar": "Formato del documento",
+  "docsBlockType": "Tipo de bloque",
+  "docsParagraph": "Párrafo",
+  "docsHeading1": "Título 1",
+  "docsHeading2": "Título 2",
+  "docsHeading3": "Título 3",
+  "docsQuote": "Cita",
+  "docsInsertImage": "Insertar imagen",
+  "docsImageSmaller": "Imagen más pequeña",
+  "docsImageLarger": "Imagen más grande",
+  "docsDeleteImage": "Eliminar imagen",
+  "docsImageBlock": "Imagen",
+  "docsLimitBlocks": "Este documento alcanzó su límite de 5000 bloques.",
+  "docsExportNotePdf": "PDF: páginas A4 con texto seleccionable. Las letras de otros alfabetos y símbolos como emojis no se dibujan; usa DOCX para esos casos.",
+  "docsExportNoteDocx": "DOCX: editable en Word y otros editores. Se conservan títulos, listas, formato e imágenes; la fuente depende del programa que lo abra.",
+  "docsExportReadyBody": "{name} · {size}",
+  "@docsExportReadyBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "docsPageBreak": "Salto de página",
+  "docsToc": "Índice",
+  "docsTocEmpty": "Añade títulos (título 1–3) para generar el índice",
+  "docsTocTitle": "Índice",
+  "docsInsertBreak": "Insertar salto de página",
+  "docsInsertToc": "Insertar índice",
+  "docsLineSpacing": "Interlineado",
+  "docsLineSpacingDefault": "Igual que el documento",
+  "docsImageWrap": "Ajustar el texto alrededor de la imagen",
+  "docsImageNoWrap": "Imagen en su propia línea",
+  "docsDeleteToc": "Eliminar índice",
+  "docsDeleteBreak": "Eliminar salto de página",
+  "docsPageSetup": "Configurar página",
+  "docsView": "Vista",
+  "docsViewFit": "Ajustar a la pantalla",
+  "docsViewPage": "Tamaño real de la hoja",
+  "docsViewFitNote": "La hoja se ajusta a la pantalla y el texto se lee cómodo. Los saltos de página se acercan a los finales, sin ser idénticos.",
+  "docsViewPageNote": "La hoja se muestra con las mismas proporciones que el archivo exportado, así que los saltos de página coinciden. Acércate con el zoom para escribir.",
+  "docsPaper": "Tamaño de papel",
+  "docsPaperLetter": "Carta",
+  "docsPaperLegal": "Legal",
+  "docsPaperOficio": "Oficio",
+  "docsPaperExecutive": "Ejecutivo",
+  "docsOrientation": "Orientación",
+  "docsPortrait": "Vertical",
+  "docsLandscape": "Horizontal",
+  "docsMargins": "Márgenes",
+  "docsMarginNarrow": "Estrechos",
+  "docsMarginNormal": "Normales",
+  "docsMarginWide": "Amplios",
+  "docsLineSpacingAll": "Interlineado del documento",
+  "docsHeaderText": "Encabezado",
+  "docsHeaderHint": "Texto en la parte superior de cada página",
+  "docsFooterText": "Pie de página",
+  "docsFooterHint": "Texto en la parte inferior de cada página",
+  "docsPageNumber": "Número de página",
+  "docsNumberNone": "Ninguno",
+  "docsNumberHeader": "En el encabezado",
+  "docsNumberFooter": "En el pie",
+  "docsNumberPlain": "1",
+  "docsNumberOfTotal": "1 / N",
+  "docsTitlePage": "Sin encabezado ni pie en la primera página",
+  "docsTitlePageNote": "Útil para una portada (la página sigue contando como la 1).",
+  "docsSelect": "Seleccionar varios párrafos",
+  "docsSelectAll": "Seleccionar todo",
+  "docsCut": "Cortar",
+  "docsDeleteSelection": "Borrar selección",
+  "docsDoneSelecting": "Terminar selección",
+  "docsCopied": "Copiado",
+  "docsSelectHint": "Mantén pulsado y arrastra para seleccionar; toca para volver a escribir",
+  "closeAction": "Cerrar",
+  "slidesOutline": "Contorno",
+  "slidesOutlineShort": "Contorno",
+  "slidesOutlineWidth": "Grosor del contorno",
+  "slidesOutlineNone": "Sin contorno",
+  "slidesRotate": "Rotar 90°",
+  "slidesRotateShort": "Rotar",
+  "docsTextColor": "Color de texto",
+  "docsHighlight": "Marcatextos",
+  "docsColorAuto": "Automático",
+  "docsHighlightNone": "Sin marcador",
+  "docsInsert": "Insertar",
+  "docsSpacingShort": "Interlineado",
+  "docsBlockTypeShort": "Estilo",
+  "docsImageShort": "Imagen",
+  "docsBreakShort": "Salto",
+  "docsTocShort": "Índice",
+  "docsSpacingDefault": "Predet.",
+  "syncSignIn": "Iniciar sesión con Google",
+  "syncSignOut": "Cerrar sesión",
+  "syncNow": "Sincronizar ahora",
+  "syncRunning": "Sincronizando…",
+  "syncAccountLine": "Cuenta: {email}",
+  "@syncAccountLine": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "syncLastAt": "Última sincronización: {date}",
+  "@syncLastAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "syncUpToDate": "Todo está al día.",
+  "syncSummary": "Enviados {up}, recibidos {down}, eliminados {del}.",
+  "@syncSummary": {
+    "placeholders": {
+      "up": {
+        "type": "String"
+      },
+      "down": {
+        "type": "String"
+      },
+      "del": {
+        "type": "String"
+      }
+    }
+  },
+  "syncConflictsNote": "{count} proyecto(s) cambiaron en dos lugares. La versión de la nube se conservó como copia.",
+  "@syncConflictsNote": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "syncFailedNote": "{count} proyecto(s) no se pudieron sincronizar y siguen pendientes.",
+  "@syncFailedNote": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "syncConflictCopy": "(copia de la nube)",
+  "errSyncNotSignedIn": "Primero inicia sesión con Google.",
+  "errSyncAuth": "No se pudo verificar tu cuenta de Google. Inicia sesión de nuevo.",
+  "errSyncNetwork": "Sin conexión. Tus cambios están a salvo en este dispositivo y se sincronizarán después.",
+  "errSyncRemote": "Google Drive no aceptó la solicitud. Inténtalo más tarde.",
+  "errSyncNewer": "La nube tiene datos de una versión más nueva de ZeroBoard. Actualiza la app.",
+  "syncAuto": "Sincronizar automáticamente",
+  "syncAutoBody": "Al editar y al abrir la app. Usa datos móviles si no hay Wi-Fi.",
+  "projectShareZboard": "Compartir como .zboard",
+  "projectSaveZboard": "Guardar .zboard en…",
+  "importProject": "Importar .zboard",
+  "importedProject": "«{title}» importado como proyecto nuevo.",
+  "@importedProject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "errPackageInvalid": "Ese archivo no es un proyecto de ZeroBoard válido o está dañado.",
+  "errPackageNewer": "Ese proyecto se creó con una versión más nueva de ZeroBoard. Actualiza la app para abrirlo.",
+  "errPackageTooLarge": "Ese archivo es demasiado grande para abrirlo.",
+  "exportScopeCustom": "Área elegida",
+  "exportAreaTitle": "Elige el área",
+  "exportAreaDone": "Listo",
+  "exportAreaHint": "Arrastra sobre el dibujo para marcar el área a exportar.",
+  "exportAreaAdjust": "arrastra las esquinas o los bordes para ajustar",
+  "exportAreaChange": "Cambiar área",
+  "close": "Cerrar",
+  "analyticsTitle": "Estadísticas de uso",
+  "analyticsShare": "Compartir estadísticas anónimas",
+  "analyticsBody": "Cuenta, en este dispositivo, cuánto usas la app con y sin internet y qué tan grandes son tus proyectos. Nunca se envían títulos, contenidos ni correo.",
+  "analyticsProfile": "Uso principal",
+  "analyticsProfileStudent": "Estudiante",
+  "analyticsProfileEducator": "Docente",
+  "analyticsProfileDesigner": "Diseño",
+  "analyticsProfileBusiness": "Negocio",
+  "analyticsSummaryProjects": "Proyectos: {total} ({simple} simples, {average} medios, {complex} complejos)",
+  "@analyticsSummaryProjects": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "simple": {
+        "type": "String"
+      },
+      "average": {
+        "type": "String"
+      },
+      "complex": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSummaryTime": "Tiempo con internet: {online} · sin internet: {offline}",
+  "@analyticsSummaryTime": {
+    "placeholders": {
+      "online": {
+        "type": "String"
+      },
+      "offline": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSummaryExports": "Exportaciones: {count}",
+  "@analyticsSummaryExports": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsPreview": "Ver qué se enviaría",
+  "analyticsPreviewTitle": "Lo que se enviaría",
+  "analyticsSendNow": "Enviar ahora",
+  "analyticsSending": "Enviando…",
+  "analyticsNoServer": "Esta copia de la app no tiene dirección de servidor: las estadísticas se cuentan aquí pero no se envían.",
+  "analyticsLastAt": "Último envío: {date}",
+  "@analyticsLastAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsPromptTitle": "¿Ayudas a mejorar ZeroBoard?",
+  "analyticsPromptBody": "Podemos contar, de forma anónima, cuánto tiempo se usa la app con y sin internet y qué tan grandes son los proyectos. No se envían títulos, contenidos, correos ni nombres. Puedes cambiarlo cuando quieras en Ajustes.",
+  "analyticsPromptYes": "Compartir",
+  "analyticsPromptNo": "Ahora no",
+  "errAnalyticsNetwork": "No se pudo conectar con el servidor de estadísticas. Se reintentará más tarde.",
+  "errAnalyticsRejected": "El servidor de estadísticas no aceptó los datos."
+}

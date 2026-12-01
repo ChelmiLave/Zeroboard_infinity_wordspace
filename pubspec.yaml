@@ -1,0 +1,39 @@
+name: zeroboard
+description: ZeroBoard - espacio de trabajo educativo offline-first (Canvas, Slides, Docs, Notes).
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  flutter_riverpod: ^3.0.0
+  go_router: ^16.0.0
+  drift: ^2.28.0
+  drift_flutter: ^0.2.7
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+  crypto: ^3.0.6
+  image: ^4.5.4
+  pdf: ^3.11.3
+  share_plus: ^11.0.0
+  file_picker: ^10.1.0
+  google_sign_in: ^7.1.0
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.5.0
+  drift_dev: ^2.28.0
+
+flutter:
+  uses-material-design: true
+  generate: true

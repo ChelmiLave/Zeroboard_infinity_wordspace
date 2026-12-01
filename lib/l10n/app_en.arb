@@ -1,0 +1,598 @@
+{
+  "@@locale": "en",
+  "appTitle": "ZeroBoard",
+  "navProjects": "Projects",
+  "navNotes": "Notes",
+  "navSettings": "Settings",
+  "projectsTitle": "My projects",
+  "filterAll": "All",
+  "typeCanvas": "Canvas",
+  "typeSlides": "Slides",
+  "typeDocument": "Docs",
+  "newProject": "New project",
+  "projectTitleLabel": "Title",
+  "projectDescriptionLabel": "Description (optional)",
+  "projectTypeLabel": "Type",
+  "create": "Create",
+  "cancel": "Cancel",
+  "rename": "Rename",
+  "renameProject": "Rename project",
+  "delete": "Delete",
+  "deleteProjectTitle": "Delete project?",
+  "deleteProjectBody": "\"{title}\" will be removed from this device.",
+  "@deleteProjectBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "errTitleEmpty": "Enter a title.",
+  "errTitleTooLong": "The title can have at most 120 characters.",
+  "errNotFound": "That project no longer exists.",
+  "errGeneric": "Something went wrong. Your work is still saved on this device.",
+  "emptyProjectsTitle": "No projects yet",
+  "emptyProjectsBody": "Create your first project. It works without internet.",
+  "emptyFilterTitle": "Nothing matches this filter",
+  "emptyFilterBody": "There are no projects of this type yet.",
+  "clearFilter": "Show all",
+  "retry": "Retry",
+  "loadError": "Could not load your projects.",
+  "syncLocal": "Local only",
+  "syncPending": "Pending sync",
+  "syncSyncing": "Syncing",
+  "syncSynced": "Synced",
+  "syncConflict": "Conflict",
+  "syncError": "Sync error",
+  "savedLocally": "Saved on this device",
+  "modifiedOn": "Modified {date}",
+  "@modifiedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "projectActions": "Project actions",
+  "notesTitle": "Notes",
+  "editorComingSoonTitle": "Editor coming soon",
+  "editorComingSoonBody": "The {type} editor arrives in a later phase. Your project is already saved on this device.",
+  "@editorComingSoonBody": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "appearance": "Appearance",
+  "themeSystem": "Automatic",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "languageSystem": "System",
+  "languageSpanish": "Español",
+  "languageEnglish": "English",
+  "cloudSync": "Cloud sync",
+  "cloudSyncBody": "Sign in with Google to keep your projects in a private folder of your Drive and open them on your other devices. Nothing else in your Drive is read.",
+  "storage": "Storage",
+  "storageBody": "Everything is saved on this device and works offline.",
+  "about": "About",
+  "aboutVersion": "ZeroBoard version {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "newNote": "New note",
+  "untitledNote": "Untitled",
+  "noteTitleHint": "Title",
+  "noteBodyHint": "Write your note…",
+  "searchNotes": "Search notes",
+  "emptyNotesTitle": "No notes yet",
+  "emptyNotesBody": "Capture quick ideas. Notes work without internet.",
+  "emptyNotesSearchTitle": "No notes found",
+  "emptyNotesSearchBody": "Try another word, tag or category.",
+  "noteColor": "Color",
+  "noteCategory": "Category",
+  "noCategory": "No category",
+  "newCategory": "New category",
+  "categoryNameLabel": "Category name",
+  "errCategoryEmpty": "Enter a category name.",
+  "errCategoryTooLong": "The name can have at most 40 characters.",
+  "noteTags": "Tags",
+  "noteTagsHint": "Separate with commas",
+  "deleteNoteTitle": "Delete note?",
+  "deleteNoteBody": "\"{title}\" will be removed from this device.",
+  "deleteNoteReferencedBody": "\"{title}\" is used in {count, plural, =1{1 canvas} other{{count} canvases}}. If you delete it, those canvases will show it as unavailable.",
+  "colorNone": "No color",
+  "colorYellow": "Yellow",
+  "colorMint": "Mint",
+  "colorBlue": "Blue",
+  "colorPink": "Pink",
+  "colorViolet": "Violet",
+  "noteSaving": "Saving…",
+  "noteSaved": "Saved on this device",
+  "noteSaveError": "Could not save yet. Your text is still here; tap to retry.",
+  "editNote": "Note",
+  "@deleteNoteBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "@deleteNoteReferencedBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toolSelect": "Select",
+  "toolText": "Text",
+  "toolRectangle": "Rectangle",
+  "toolEllipse": "Ellipse",
+  "toolLine": "Line",
+  "undo": "Undo",
+  "redo": "Redo",
+  "resetView": "Reset view",
+  "styleTitle": "Style",
+  "fillColor": "Fill",
+  "strokeColor": "Border",
+  "textColor": "Text color",
+  "strokeWidth": "Thickness",
+  "fontSize": "Text size",
+  "editText": "Edit text",
+  "duplicate": "Duplicate",
+  "bringToFront": "Bring to front",
+  "sendToBack": "Send to back",
+  "deleteElement": "Delete element",
+  "noFill": "No fill",
+  "canvasLimitReached": "This canvas reached its limit of 2000 elements.",
+  "canvasSaveError": "Could not save yet. Your changes are still here; tap to retry.",
+  "errContentCorrupt": "This project's content could not be read. It was not modified.",
+  "errContentNewer": "This project was saved by a newer version of ZeroBoard. Update the app to open it.",
+  "canvasEmptyHint": "Pick a tool, then tap or drag on the canvas.",
+  "selectToStyle": "Select an element to change its style.",
+  "colorBlack": "Black",
+  "colorGray": "Gray",
+  "colorRed": "Red",
+  "colorOrange": "Orange",
+  "colorGreen": "Green",
+  "colorTeal": "Teal",
+  "colorWhite": "White",
+  "save": "Save",
+  "insertTitle": "Insert",
+  "insertSticky": "Sticky note",
+  "insertImage": "Image",
+  "insertNote": "Note from Notes",
+  "pickNoteTitle": "Choose a note",
+  "pickNoteEmpty": "No notes yet. Create one in the Notes tab.",
+  "noteUnavailable": "Note unavailable",
+  "imageUnavailable": "Image unavailable",
+  "openNote": "Open note",
+  "noteReferenceHint": "Shows the live note. Editing the note updates this canvas.",
+  "errAssetTooLarge": "That image is larger than 25 MB.",
+  "errAssetUnsupported": "Only JPG, PNG, WebP and GIF images are supported.",
+  "toolPen": "Pencil",
+  "toolArrow": "Free arrow",
+  "toolMulti": "Select several",
+  "groupAction": "Group",
+  "ungroupAction": "Ungroup",
+  "bringForward": "Forward",
+  "sendBackward": "Backward",
+  "deleteSelection": "Delete selection",
+  "selectedCount": "{count, plural, =1{1 element selected} other{{count} elements selected}}",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "arrowHeadToggle": "Arrow head",
+  "closePanel": "Close panel",
+  "shapesTitle": "Shapes",
+  "toolRounded": "Rounded rectangle",
+  "toolDiamond": "Diamond (decision)",
+  "toolParallelogram": "Parallelogram (input/output)",
+  "toolTriangle": "Triangle",
+  "toolHexagon": "Hexagon (preparation)",
+  "toolLineArrow": "Arrow (straight)",
+  "copy": "Copy",
+  "paste": "Paste",
+  "quickActions": "Quick actions",
+  "fingerDraws": "Finger draws",
+  "exportTitle": "Export",
+  "exportFormat": "Format",
+  "exportScope": "Area",
+  "exportScopeAll": "Fit to content",
+  "exportScopeVisible": "Visible area",
+  "exportSizeInfo": "Longest side: {pixels} px",
+  "@exportSizeInfo": {
+    "placeholders": {
+      "pixels": {
+        "type": "int"
+      }
+    }
+  },
+  "exportReduced": "Resolution lowered to respect this device's memory limits.",
+  "exportPdfNote": "The PDF holds the drawing as an image at the chosen resolution.",
+  "exportAction": "Export",
+  "exportWorking": "Exporting…",
+  "exportReady": "File ready",
+  "exportReadyBody": "{name} · {width} × {height} px · {size}",
+  "@exportReadyBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "width": {
+        "type": "int"
+      },
+      "height": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "exportSave": "Save to…",
+  "exportSaved": "Saved",
+  "exportShare": "Share",
+  "exportClose": "Close",
+  "exportEmpty": "There is nothing to export yet.",
+  "errExportNoSpace": "Not enough storage space to export. Free some space and try again.",
+  "errExportFailed": "The export failed. Try a lower resolution or a smaller area.",
+  "exportQuality": "Quality",
+  "exportQualityLow": "Low",
+  "exportQualityMedium": "Medium",
+  "exportQualityHigh": "High",
+  "slidesAddSlide": "Add slide",
+  "slidesDuplicate": "Duplicate slide",
+  "slidesDelete": "Delete slide",
+  "slidesMoveEarlier": "Move slide earlier",
+  "slidesMoveLater": "Move slide later",
+  "slidesBackground": "Slide background",
+  "slidesPresent": "Present",
+  "slidesAddText": "Add text",
+  "slidesShapeRectangle": "Rectangle",
+  "slidesShapeRounded": "Rounded rectangle",
+  "slidesShapeEllipse": "Ellipse",
+  "slidesEditText": "Edit text",
+  "slidesTextHint": "Text of the element",
+  "slidesFontBigger": "Larger text",
+  "slidesFontSmaller": "Smaller text",
+  "slidesFillColor": "Fill color",
+  "slidesTextColor": "Text color",
+  "slidesDeleteElement": "Delete element",
+  "slidesBringForward": "Bring to front",
+  "slidesSendBack": "Send to back",
+  "slidesPickColor": "Pick a color",
+  "slidesLimitSlides": "This presentation reached its limit of 100 slides.",
+  "slidesLimitElements": "This slide reached its limit of 200 elements.",
+  "slidesSlideLabel": "Slide {number}",
+  "slidesCounter": "{current} / {total}",
+  "@slidesSlideLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "@slidesCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "slidesExportNote": "PDF and PPTX include every slide. PNG and JPG export the current slide.",
+  "fmtTextFormat": "Text format",
+  "fmtAlign": "Alignment",
+  "fmtList": "List",
+  "fmtClose": "Close options",
+  "fmtBold": "Bold",
+  "fmtItalic": "Italic",
+  "fmtUnderline": "Underline",
+  "fmtStrike": "Strikethrough",
+  "fmtAlignStart": "Align to start",
+  "fmtAlignCenter": "Center",
+  "fmtAlignEnd": "Align to end",
+  "fmtAlignJustify": "Justify",
+  "fmtListBullet": "Bulleted list",
+  "fmtListNumbered": "Numbered list",
+  "fmtListNone": "No list",
+  "fmtListDash": "Dashes",
+  "fmtListArrow": "Arrows",
+  "fmtListCheck": "Check marks",
+  "fmtListLettered": "Letters (a, b, c)",
+  "fmtListRoman": "Roman numerals (i, ii, iii)",
+  "slidesAddImage": "Add image",
+  "slidesTemplates": "Layouts and themes",
+  "slidesTemplatesLayouts": "New slide from a layout",
+  "slidesTemplatesThemes": "Deck theme",
+  "slidesThemeNote": "Changes every slide's background and the color of free text. Shapes and images keep their colors.",
+  "slideLayoutBlank": "Blank",
+  "slideLayoutTitle": "Title",
+  "slideLayoutTitleContent": "Title and list",
+  "slideLayoutTwoColumns": "Two columns",
+  "slideLayoutSection": "Section",
+  "slideLayoutImageCaption": "Image and caption",
+  "slideThemeLight": "Light",
+  "slideThemeDark": "Dark",
+  "slideThemeOcean": "Ocean",
+  "slideThemeForest": "Forest",
+  "slideThemeSunset": "Sunset",
+  "slideTextTitle": "Title",
+  "slideTextSubtitle": "Subtitle",
+  "slideTextContent": "Point",
+  "slideTextColumn": "Heading",
+  "slideTextSection": "New section",
+  "slideTextCaption": "Image caption",
+  "slideTextImage": "Image area",
+  "slidesPptxNote": "PowerPoint file with editable text and shapes. Fonts follow the device that opens it (Calibri by default).",
+  "slidesZoomIn": "Zoom in",
+  "slidesZoomOut": "Zoom out",
+  "slidesZoomFit": "Fit to screen",
+  "slidesMoreActions": "More slide actions",
+  "slidesAddTextShort": "Text",
+  "slidesShapeRectangleShort": "Square",
+  "slidesShapeRoundedShort": "Rounded",
+  "slidesShapeEllipseShort": "Ellipse",
+  "slidesAddImageShort": "Image",
+  "slidesEditTextShort": "Edit",
+  "slidesTextColorShort": "Text color",
+  "slidesFillColorShort": "Fill",
+  "slidesBringForwardShort": "Forward",
+  "slidesSendBackShort": "Back",
+  "slidesDeleteElementShort": "Delete",
+  "docsHint": "Start writing…",
+  "docsFormatBar": "Document formatting",
+  "docsBlockType": "Block type",
+  "docsParagraph": "Paragraph",
+  "docsHeading1": "Heading 1",
+  "docsHeading2": "Heading 2",
+  "docsHeading3": "Heading 3",
+  "docsQuote": "Quote",
+  "docsInsertImage": "Insert image",
+  "docsImageSmaller": "Smaller image",
+  "docsImageLarger": "Larger image",
+  "docsDeleteImage": "Delete image",
+  "docsImageBlock": "Image",
+  "docsLimitBlocks": "This document reached its limit of 5000 blocks.",
+  "docsExportNotePdf": "PDF: A4 pages with selectable text. Letters outside the Latin alphabet and symbols such as emoji are not drawn; use DOCX for those.",
+  "docsExportNoteDocx": "DOCX: editable in Word and other editors. Headings, lists, formatting and images are kept; the font depends on the program that opens it.",
+  "docsExportReadyBody": "{name} · {size}",
+  "@docsExportReadyBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "docsPageBreak": "Page break",
+  "docsToc": "Table of contents",
+  "docsTocEmpty": "Add headings (title 1–3) to build the table of contents",
+  "docsTocTitle": "Contents",
+  "docsInsertBreak": "Insert page break",
+  "docsInsertToc": "Insert table of contents",
+  "docsLineSpacing": "Line spacing",
+  "docsLineSpacingDefault": "Same as the document",
+  "docsImageWrap": "Wrap text around the image",
+  "docsImageNoWrap": "Image on its own line",
+  "docsDeleteToc": "Delete table of contents",
+  "docsDeleteBreak": "Delete page break",
+  "docsPageSetup": "Page setup",
+  "docsView": "View",
+  "docsViewFit": "Fit to screen",
+  "docsViewPage": "True page size",
+  "docsViewFitNote": "The sheet fits the screen and the text stays easy to read. Page breaks are close to the final ones, not identical.",
+  "docsViewPageNote": "The sheet is shown in the same proportions as the exported file, so page breaks match. Zoom in to write.",
+  "docsPaper": "Paper size",
+  "docsPaperLetter": "Letter",
+  "docsPaperLegal": "Legal",
+  "docsPaperOficio": "Oficio",
+  "docsPaperExecutive": "Executive",
+  "docsOrientation": "Orientation",
+  "docsPortrait": "Portrait",
+  "docsLandscape": "Landscape",
+  "docsMargins": "Margins",
+  "docsMarginNarrow": "Narrow",
+  "docsMarginNormal": "Normal",
+  "docsMarginWide": "Wide",
+  "docsLineSpacingAll": "Line spacing of the document",
+  "docsHeaderText": "Header",
+  "docsHeaderHint": "Text at the top of every page",
+  "docsFooterText": "Footer",
+  "docsFooterHint": "Text at the bottom of every page",
+  "docsPageNumber": "Page number",
+  "docsNumberNone": "None",
+  "docsNumberHeader": "In header",
+  "docsNumberFooter": "In footer",
+  "docsNumberPlain": "1",
+  "docsNumberOfTotal": "1 / N",
+  "docsTitlePage": "No header or footer on the first page",
+  "docsTitlePageNote": "Useful for a cover page (the page still counts as page 1).",
+  "docsSelect": "Select across paragraphs",
+  "docsSelectAll": "Select all",
+  "docsCut": "Cut",
+  "docsDeleteSelection": "Delete selection",
+  "docsDoneSelecting": "Done selecting",
+  "docsCopied": "Copied",
+  "docsSelectHint": "Press and hold, then drag to select; tap to go back to typing",
+  "closeAction": "Close",
+  "slidesOutline": "Outline",
+  "slidesOutlineShort": "Outline",
+  "slidesOutlineWidth": "Outline width",
+  "slidesOutlineNone": "No outline",
+  "slidesRotate": "Rotate 90°",
+  "slidesRotateShort": "Rotate",
+  "docsTextColor": "Text color",
+  "docsHighlight": "Highlighter",
+  "docsColorAuto": "Automatic",
+  "docsHighlightNone": "No highlight",
+  "docsInsert": "Insert",
+  "docsSpacingShort": "Line spacing",
+  "docsBlockTypeShort": "Style",
+  "docsImageShort": "Image",
+  "docsBreakShort": "Break",
+  "docsTocShort": "Contents",
+  "docsSpacingDefault": "Default",
+  "syncSignIn": "Sign in with Google",
+  "syncSignOut": "Sign out",
+  "syncNow": "Sync now",
+  "syncRunning": "Syncing…",
+  "syncAccountLine": "Account: {email}",
+  "@syncAccountLine": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "syncLastAt": "Last sync: {date}",
+  "@syncLastAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "syncUpToDate": "Everything is up to date.",
+  "syncSummary": "Sent {up}, received {down}, deleted {del}.",
+  "@syncSummary": {
+    "placeholders": {
+      "up": {
+        "type": "String"
+      },
+      "down": {
+        "type": "String"
+      },
+      "del": {
+        "type": "String"
+      }
+    }
+  },
+  "syncConflictsNote": "{count} project(s) changed in two places. The cloud version was kept as a copy.",
+  "@syncConflictsNote": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "syncFailedNote": "{count} project(s) could not be synced and stay pending.",
+  "@syncFailedNote": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "syncConflictCopy": "(copy from the cloud)",
+  "errSyncNotSignedIn": "Sign in with Google first.",
+  "errSyncAuth": "Could not verify your Google account. Sign in again.",
+  "errSyncNetwork": "No connection. Your changes are safe on this device and will sync later.",
+  "errSyncRemote": "Google Drive did not accept the request. Try again later.",
+  "errSyncNewer": "The cloud has data from a newer version of ZeroBoard. Update the app.",
+  "syncAuto": "Sync automatically",
+  "syncAutoBody": "When you edit, and when you open the app. Uses mobile data if there is no Wi-Fi.",
+  "projectShareZboard": "Share as .zboard",
+  "projectSaveZboard": "Save .zboard to…",
+  "importProject": "Import .zboard",
+  "importedProject": "“{title}” imported as a new project.",
+  "@importedProject": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "errPackageInvalid": "That file is not a valid ZeroBoard project or it is damaged.",
+  "errPackageNewer": "That project was made with a newer version of ZeroBoard. Update the app to open it.",
+  "errPackageTooLarge": "That file is too large to open.",
+  "exportScopeCustom": "Chosen area",
+  "exportAreaTitle": "Choose the area",
+  "exportAreaDone": "Done",
+  "exportAreaHint": "Drag over the drawing to mark the area to export.",
+  "exportAreaAdjust": "drag the corners or edges to adjust",
+  "exportAreaChange": "Change area",
+  "close": "Close",
+  "analyticsTitle": "Usage statistics",
+  "analyticsShare": "Share anonymous statistics",
+  "analyticsBody": "Counts, on this device, how long you use the app with and without internet and how big your projects are. Titles, contents and email are never sent.",
+  "analyticsProfile": "Main use",
+  "analyticsProfileStudent": "Student",
+  "analyticsProfileEducator": "Educator",
+  "analyticsProfileDesigner": "Designer",
+  "analyticsProfileBusiness": "Business",
+  "analyticsSummaryProjects": "Projects: {total} ({simple} simple, {average} average, {complex} complex)",
+  "@analyticsSummaryProjects": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "simple": {
+        "type": "String"
+      },
+      "average": {
+        "type": "String"
+      },
+      "complex": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSummaryTime": "Time online: {online} · offline: {offline}",
+  "@analyticsSummaryTime": {
+    "placeholders": {
+      "online": {
+        "type": "String"
+      },
+      "offline": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSummaryExports": "Exports: {count}",
+  "@analyticsSummaryExports": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsPreview": "See what would be sent",
+  "analyticsPreviewTitle": "What would be sent",
+  "analyticsSendNow": "Send now",
+  "analyticsSending": "Sending…",
+  "analyticsNoServer": "This copy of the app has no server address, so statistics are counted here but not sent.",
+  "analyticsLastAt": "Last upload: {date}",
+  "@analyticsLastAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsPromptTitle": "Help improve ZeroBoard?",
+  "analyticsPromptBody": "We can count, anonymously, how long the app is used with and without internet and how big projects are. No titles, contents, emails or names are sent. You can change this any time in Settings.",
+  "analyticsPromptYes": "Share",
+  "analyticsPromptNo": "Not now",
+  "errAnalyticsNetwork": "Could not reach the statistics server. It will try again later.",
+  "errAnalyticsRejected": "The statistics server did not accept the data."
+}
